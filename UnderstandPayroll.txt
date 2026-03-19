@@ -1,0 +1,9 @@
+I want you to make a complete change in the code for this project to make it function like this. update all the place that need to be updated. 
+
+
+Task: "The Project PromptContext: Build a VB.NET Windows Forms application named "IntegratedManagementSystem" using a modern, vibrant UI (Flat Design, rounded buttons, and a consistent color palette).Architecture: > 1. LoginForm: Hardcoded credentials (admin/level300). Password must be masked.
+2. Dashboard: Navigation hub with buttons for Hospital Billing, Student Loan, and Logout.
+3. HospitalBillingForm: Calculate Ward Charges (General: 200, Semi-Private: 350, Private: 500), add optional services (Lab: 150, X-Ray: 100, Surgery: 1000), apply 12% VAT, and flag "Premium Billing" if > 5000.
+4. StudentLoanForm: Validate eligibility (GPA ≥ 2.5 AND Income < 40,000). If eligible, use the amortization formula $M = \frac{Pr(1+r)^n}{(1+r)^n-1}$ where $r = 0.08/12$ and $n=60$ to calculate monthly and total repayment.Requirements: > * Use Guna UI or standard WinForms with custom styling for a modern look.
+* Implement proper form navigation (.Show() and .Hide()).
+* Include comprehensive comments for each module.Separate business logic from UI event handlers where possible.Pro-Tips for a "Beautiful UI" in WinFormsSince you are used to Next.js and Flutter, standard WinForms can feel dated. To make it look modern:Color Palette: Use a "Dark Mode" background (e.g., #2D2D30) with vibrant accents like Electric Blue or Teal for buttons.Controls: If you don't want to use third-party libraries like Guna, set FlatStyle to Flat on all buttons and use Padding to give elements breathing room.Icons: Use FontAwesome or Material Design icons (as PNGs) on your Dashboard buttons to make it more intuitive"
